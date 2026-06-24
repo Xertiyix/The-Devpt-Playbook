@@ -1,0 +1,13 @@
+# Netlify configuration — full Next.js runtime (SSR/ISR-capable).
+# Netlify auto-installs @netlify/plugin-nextjs when it detects Next.js;
+# pinning it here makes the build explicit and import-zero-click.
+
+[build]
+  command = "next build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"

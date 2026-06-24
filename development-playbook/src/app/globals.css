@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --paper: #f4efe3;
+  --ink: #15191f;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Small uppercase editorial label */
+.label {
+  font-family: var(--font-plex-mono), monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.6875rem;
+  font-weight: 500;
+}
+
+/* Thin rule used between editorial sections */
+.hairline {
+  border-color: #ebe4d2;
+}
+
+/* Soft architectural grid overlay used in hero / blocks */
+.grid-lines {
+  background-image:
+    linear-gradient(to right, rgba(21, 25, 31, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(21, 25, 31, 0.05) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+::selection {
+  background: #d87a5f;
+  color: #15191f;
+}
+
+a {
+  color: inherit;
+}
+
+/* Focus ring for accessibility */
+*:focus-visible {
+  outline: 2px solid #b84a2d;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
